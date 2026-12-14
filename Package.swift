@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZingCoachSDK",
-            url: "https://github.com/Muze-Fitness/zing-coach-sdk-ios/releases/download/2.5.0/ZingCoachSDK.xcframework.zip",
-            checksum: "97876718a274f928a86edfd6ba6d56918a4bfdd675cdfec7919715f1a896be2c"
+            url: "https://github.com/Muze-Fitness/zing-coach-sdk-ios/releases/download/2.6.0/ZingCoachSDK.xcframework.zip",
+            checksum: "53e02641922b90a5fc61377cc8ed047992d57ae49d97ce434cfa1805f51ea896"
         ),
         .target(
             name: "ZingCoach",
